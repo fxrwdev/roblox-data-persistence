@@ -1,0 +1,39 @@
+{
+	"name": "RobloxDataPersistence",
+	"tree": {
+		"$className": "DataModel",
+
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"DataConfig": {
+				"$path": "ReplicatedStorage/DataConfig.lua"
+			}
+		},
+
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			"DataManager": {
+				"$path": "ServerScriptService/DataManager.lua"
+			},
+			"Replication": {
+				"$path": "ServerScriptService/Replication.lua"
+			},
+			"StatsAPI": {
+				"$path": "ServerScriptService/StatsAPI.lua"
+			},
+			"PlayerDataHandler": {
+				"$path": "ServerScriptService/PlayerDataHandler.server.lua"
+			},
+			"DemoCommands": {
+				"$path": "ServerScriptService/DemoCommands.server.lua"
+			}
+		},
+
+		"StarterGui": {
+			"$className": "StarterGui",
+			"StatsDisplay": {
+				"$path": "StarterGui/StatsDisplay.client.lua"
+			}
+		}
+	}
+}
